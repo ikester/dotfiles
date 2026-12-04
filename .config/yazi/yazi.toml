@@ -1,0 +1,4 @@
+# Add shared Yazi overrides here. Other settings use Yazi's built-in defaults.
+
+[mgr]
+sort_by = "natural"
